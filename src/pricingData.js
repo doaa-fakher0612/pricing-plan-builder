@@ -1,4 +1,4 @@
-export const data ={
+export const  data ={
     
   "plans": [
     {"id":"starter","name":"Starter","description":"For individuals and small projects","monthlyPrice":12,"yearlyPrice":120,"features":["3 projects","5 GB storage","Email support"],"recommended":false},

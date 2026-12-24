@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 
-function BillingSection() {
-  const [billing, setBilling] = useState("yearly");
+function BillingSection({ billing, setBilling }) {
+
   return (
     <>
       <div className="bg-white flex w-full lg:w-fit  lg:inline-flex  border border-[#E2E8F0]  rounded-lg p-1  ">

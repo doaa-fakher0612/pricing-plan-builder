@@ -7,7 +7,7 @@ function PlansSection({billing, selectedPlanId ,setSelectedPlanId}) {
    
 
   return (
-    <div id="plansSection" className="flex flex-col gap-3 grid-cols-1 ">
+    <section id="plansSection" className="flex flex-col gap-3 grid-cols-1 ">
       <p className="font-bold text-lg ">Plans</p>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3  gap-4 lg:gap-5">
@@ -27,7 +27,7 @@ function PlansSection({billing, selectedPlanId ,setSelectedPlanId}) {
           />
         ))}
       </div>
-    </div>
+    </section>
   );
 }
 

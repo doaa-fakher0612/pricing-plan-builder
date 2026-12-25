@@ -60,7 +60,7 @@ function PlanCard({
 
       <button
         onClick={() => setSelectedPlanId(isSelected ? null : id)}
-        className={` border-2 border-primary rounded-lg p-2.5 w-full text-primary font-semibold ${isSelected ? "bg-primary text-white" : "bg-white text-primary"}`}
+        className={` border-2 cursor-pointer border-primary rounded-lg p-2.5 w-full text-primary font-semibold ${isSelected ? "bg-primary text-white" : "bg-white text-primary"}`}
       >
         {isSelected ? "Selected Plan" : `Select ${name}`}
       </button>

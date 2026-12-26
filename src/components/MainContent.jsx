@@ -13,7 +13,7 @@ function MainContent( {billing , selectedPlanId, setSelectedPlanId,selectedOnes,
           <AddOneSection billing={billing}   selectedOnes={selectedOnes} setSelectedOnes={setSelectedOnes} />
         </div>
         <div id="right" className="lg:col-span-4  ">
-         <OrderSummary/>
+         <OrderSummary billing={billing} selectedPlanId={selectedPlanId}  selectedOnes={selectedOnes} />
         </div>
       </section>
     </>
